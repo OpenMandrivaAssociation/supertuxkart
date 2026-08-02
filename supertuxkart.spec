@@ -38,6 +38,7 @@ Source1:	https://sourceforge.net/code-snapshots/svn/s/su/supertuxkart/code/super
 # ## Source100	%{name}.rpmlintrc
 # ## Patch0		https://github.com/supertuxkart/stk-code/commit/0c2b81ac1f9ff29f5012a98f530880b87f416337.patch
 # ## Patch1		supertuxkart-1.4-compile.patch
+BuildRequires:  make
 BuildRequires:	cmake
 BuildRequires:	imagemagick
 BuildRequires:	mcpp-devel
